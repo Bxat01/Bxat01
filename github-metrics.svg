@@ -1,13 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="495" height="356" viewBox="0 0 495 356" role="img" aria-label="GitHub metrics for Bxat01">
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="380" viewBox="0 0 600 380" role="img" aria-label="GitHub metrics for Bxat01">
   <style>
     .name{font:600 18px 'Segoe UI',Ubuntu,sans-serif;fill:#e6edf3}
     .login{font:400 14px 'Segoe UI',Ubuntu,sans-serif;fill:#8b949e}
     .bio{font:400 12px 'Segoe UI',Ubuntu,sans-serif;fill:#8b949e}
-    .val{font:600 15px 'Segoe UI',Ubuntu,sans-serif;fill:#e6edf3}
-    .lbl{font:400 12px 'Segoe UI',Ubuntu,sans-serif;fill:#8b949e}
+    .val{font:600 14px 'Segoe UI',Ubuntu,sans-serif;fill:#e6edf3}
+    .lbl{font:400 10.5px 'Segoe UI',Ubuntu,sans-serif;fill:#8b949e}
     .head{font:600 12px 'Segoe UI',Ubuntu,sans-serif;fill:#8b949e;letter-spacing:.6px}
   </style>
-  <rect x="0.5" y="0.5" width="494" height="355" rx="8" fill="#0d1117" stroke="#30363d"/>
+  <rect x="0" y="0" width="600" height="380" rx="8" fill="#0d1117"/>
   <g transform="translate(24,22)">
     <defs><clipPath id="av"><circle cx="32" cy="32" r="32"/></clipPath></defs>
     <image href="data:image/jpeg;base64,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" x="0" y="0" width="64" height="64" clip-path="url(#av)"/>
@@ -16,54 +16,64 @@
     <text x="80" y="67" class="bio">building stuff — websites, apps, and game dev.</text>
     <text x="80" y="84" class="bio">Dallas, Texas</text>
   </g>
-  <line x1="24" y1="108" x2="471" y2="108" stroke="#21262d"/>
-  <g transform="translate(24,124)">
+  <line x1="24" y1="116" x2="576" y2="116" stroke="#21262d"/>
+  <g transform="translate(24,132)">
   <g transform="translate(0,0)">
-    <svg x="0" y="0" width="16" height="16" viewBox="0 0 16 16" fill="#8b949e"><path d="M2 2.5A2.5 2.5 0 0 1 4.5 0h8.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1 0-1.5h1.75v-2h-8a1 1 0 0 0-.714 1.7.75.75 0 1 1-1.072 1.05A2.495 2.495 0 0 1 2 11.5Zm10.5-1h-8a1 1 0 0 0-1 1v6.708A2.486 2.486 0 0 1 4.5 9h8ZM5 12.25a.25.25 0 0 1 .25-.25h3.5a.25.25 0 0 1 .25.25v3.25a.25.25 0 0 1-.4.2l-1.45-1.087a.249.249 0 0 0-.3 0L5.4 15.7a.25.25 0 0 1-.4-.2Z"/></svg>
-    <text x="24" y="13" class="val">11</text>
-    <text x="24" y="30" class="lbl">Repositories</text>
+    <svg x="0" y="0" width="14" height="14" viewBox="0 0 16 16" fill="#8b949e"><path d="M2 2.5A2.5 2.5 0 0 1 4.5 0h8.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1 0-1.5h1.75v-2h-8a1 1 0 0 0-.714 1.7.75.75 0 1 1-1.072 1.05A2.495 2.495 0 0 1 2 11.5Zm10.5-1h-8a1 1 0 0 0-1 1v6.708A2.486 2.486 0 0 1 4.5 9h8ZM5 12.25a.25.25 0 0 1 .25-.25h3.5a.25.25 0 0 1 .25.25v3.25a.25.25 0 0 1-.4.2l-1.45-1.087a.249.249 0 0 0-.3 0L5.4 15.7a.25.25 0 0 1-.4-.2Z"/></svg>
+    <text x="20" y="12" class="val">11</text>
+    <text x="20" y="27" class="lbl">Public repos</text>
   </g>
-  <g transform="translate(122,0)">
-    <svg x="0" y="0" width="16" height="16" viewBox="0 0 16 16" fill="#8b949e"><path d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.751.751 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Z"/></svg>
-    <text x="24" y="13" class="val">34</text>
-    <text x="24" y="30" class="lbl">Stars</text>
+  <g transform="translate(110,0)">
+    <svg x="0" y="0" width="14" height="14" viewBox="0 0 16 16" fill="#8b949e"><path d="M4 4a4 4 0 0 1 8 0v2h.25c.966 0 1.75.784 1.75 1.75v5.5A1.75 1.75 0 0 1 12.25 15h-8.5A1.75 1.75 0 0 1 2 13.25v-5.5C2 6.784 2.784 6 3.75 6H4Zm8.25 3.5h-8.5a.25.25 0 0 0-.25.25v5.5c0 .138.112.25.25.25h8.5a.25.25 0 0 0 .25-.25v-5.5a.25.25 0 0 0-.25-.25ZM10.5 6V4a2.5 2.5 0 1 0-5 0v2Z"/></svg>
+    <text x="20" y="12" class="val">125</text>
+    <text x="20" y="27" class="lbl">Private repos</text>
   </g>
-  <g transform="translate(244,0)">
-    <svg x="0" y="0" width="16" height="16" viewBox="0 0 16 16" fill="#8b949e"><path d="M2 5.5a3.5 3.5 0 1 1 5.898 2.549 5.508 5.508 0 0 1 3.034 4.084.75.75 0 1 1-1.482.235 4 4 0 0 0-7.9 0 .75.75 0 0 1-1.482-.236A5.507 5.507 0 0 1 3.102 8.05 3.493 3.493 0 0 1 2 5.5ZM11 4a3.001 3.001 0 0 1 2.22 5.018 5.01 5.01 0 0 1 2.56 3.012.749.749 0 0 1-.885.954.752.752 0 0 1-.549-.514 3.507 3.507 0 0 0-2.522-2.372.75.75 0 0 1-.574-.73v-.352a.75.75 0 0 1 .416-.672A1.5 1.5 0 0 0 11 5.5.75.75 0 0 1 11 4Zm-5.5-.5a2 2 0 1 0-.001 3.999A2 2 0 0 0 5.5 3.5Z"/></svg>
-    <text x="24" y="13" class="val">18</text>
-    <text x="24" y="30" class="lbl">Followers</text>
+  <g transform="translate(220,0)">
+    <svg x="0" y="0" width="14" height="14" viewBox="0 0 16 16" fill="#8b949e"><path d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.751.751 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Z"/></svg>
+    <text x="20" y="12" class="val">37</text>
+    <text x="20" y="27" class="lbl">Stars</text>
   </g>
-  <g transform="translate(366,0)">
-    <svg x="0" y="0" width="16" height="16" viewBox="0 0 16 16" fill="#8b949e"><path d="M2 5.5a3.5 3.5 0 1 1 5.898 2.549 5.508 5.508 0 0 1 3.034 4.084.75.75 0 1 1-1.482.235 4 4 0 0 0-7.9 0 .75.75 0 0 1-1.482-.236A5.507 5.507 0 0 1 3.102 8.05 3.493 3.493 0 0 1 2 5.5ZM11 4a3.001 3.001 0 0 1 2.22 5.018 5.01 5.01 0 0 1 2.56 3.012.749.749 0 0 1-.885.954.752.752 0 0 1-.549-.514 3.507 3.507 0 0 0-2.522-2.372.75.75 0 0 1-.574-.73v-.352a.75.75 0 0 1 .416-.672A1.5 1.5 0 0 0 11 5.5.75.75 0 0 1 11 4Zm-5.5-.5a2 2 0 1 0-.001 3.999A2 2 0 0 0 5.5 3.5Z"/></svg>
-    <text x="24" y="13" class="val">15</text>
-    <text x="24" y="30" class="lbl">Following</text>
+  <g transform="translate(330,0)">
+    <svg x="0" y="0" width="14" height="14" viewBox="0 0 16 16" fill="#8b949e"><path d="M2 5.5a3.5 3.5 0 1 1 5.898 2.549 5.508 5.508 0 0 1 3.034 4.084.75.75 0 1 1-1.482.235 4 4 0 0 0-7.9 0 .75.75 0 0 1-1.482-.236A5.507 5.507 0 0 1 3.102 8.05 3.493 3.493 0 0 1 2 5.5ZM11 4a3.001 3.001 0 0 1 2.22 5.018 5.01 5.01 0 0 1 2.56 3.012.749.749 0 0 1-.885.954.752.752 0 0 1-.549-.514 3.507 3.507 0 0 0-2.522-2.372.75.75 0 0 1-.574-.73v-.352a.75.75 0 0 1 .416-.672A1.5 1.5 0 0 0 11 5.5.75.75 0 0 1 11 4Zm-5.5-.5a2 2 0 1 0-.001 3.999A2 2 0 0 0 5.5 3.5Z"/></svg>
+    <text x="20" y="12" class="val">18</text>
+    <text x="20" y="27" class="lbl">Followers</text>
   </g>
-  <g transform="translate(0,52)">
-    <svg x="0" y="0" width="16" height="16" viewBox="0 0 16 16" fill="#8b949e"><path d="M11.93 8.5a4.002 4.002 0 0 1-7.86 0H.75a.75.75 0 0 1 0-1.5h3.32a4.002 4.002 0 0 1 7.86 0h3.32a.75.75 0 0 1 0 1.5Zm-1.43-.75a2.5 2.5 0 1 0-5 0 2.5 2.5 0 0 0 5 0Z"/></svg>
-    <text x="24" y="13" class="val">2.4k</text>
-    <text x="24" y="30" class="lbl">Commits</text>
+  <g transform="translate(440,0)">
+    <svg x="0" y="0" width="14" height="14" viewBox="0 0 16 16" fill="#8b949e"><path d="M2 5.5a3.5 3.5 0 1 1 5.898 2.549 5.508 5.508 0 0 1 3.034 4.084.75.75 0 1 1-1.482.235 4 4 0 0 0-7.9 0 .75.75 0 0 1-1.482-.236A5.507 5.507 0 0 1 3.102 8.05 3.493 3.493 0 0 1 2 5.5ZM11 4a3.001 3.001 0 0 1 2.22 5.018 5.01 5.01 0 0 1 2.56 3.012.749.749 0 0 1-.885.954.752.752 0 0 1-.549-.514 3.507 3.507 0 0 0-2.522-2.372.75.75 0 0 1-.574-.73v-.352a.75.75 0 0 1 .416-.672A1.5 1.5 0 0 0 11 5.5.75.75 0 0 1 11 4Zm-5.5-.5a2 2 0 1 0-.001 3.999A2 2 0 0 0 5.5 3.5Z"/></svg>
+    <text x="20" y="12" class="val">15</text>
+    <text x="20" y="27" class="lbl">Following</text>
   </g>
-  <g transform="translate(122,52)">
-    <svg x="0" y="0" width="16" height="16" viewBox="0 0 16 16" fill="#8b949e"><path d="M1.5 3.25a2.25 2.25 0 1 1 3 2.122v5.256a2.251 2.251 0 1 1-1.5 0V5.372A2.25 2.25 0 0 1 1.5 3.25Zm5.677-.177L9.573.677A.25.25 0 0 1 10 .854V2.5h1A2.5 2.5 0 0 1 13.5 5v5.628a2.251 2.251 0 1 1-1.5 0V5a1 1 0 0 0-1-1h-1v1.646a.25.25 0 0 1-.427.177L7.177 3.427a.25.25 0 0 1 0-.354ZM3.75 2.5a.75.75 0 1 0 0 1.5.75.75 0 0 0 0-1.5Zm0 9.5a.75.75 0 1 0 0 1.5.75.75 0 0 0 0-1.5Zm8.25.75a.75.75 0 1 0 1.5 0 .75.75 0 0 0-1.5 0Z"/></svg>
-    <text x="24" y="13" class="val">25</text>
-    <text x="24" y="30" class="lbl">Pull requests</text>
+  <g transform="translate(0,58)">
+    <svg x="0" y="0" width="14" height="14" viewBox="0 0 16 16" fill="#8b949e"><path d="M11.93 8.5a4.002 4.002 0 0 1-7.86 0H.75a.75.75 0 0 1 0-1.5h3.32a4.002 4.002 0 0 1 7.86 0h3.32a.75.75 0 0 1 0 1.5Zm-1.43-.75a2.5 2.5 0 1 0-5 0 2.5 2.5 0 0 0 5 0Z"/></svg>
+    <text x="20" y="12" class="val">2.4k</text>
+    <text x="20" y="27" class="lbl">Commits</text>
   </g>
-  <g transform="translate(244,52)">
-    <svg x="0" y="0" width="16" height="16" viewBox="0 0 16 16" fill="#8b949e"><path d="M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3ZM8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z"/></svg>
-    <text x="24" y="13" class="val">7</text>
-    <text x="24" y="30" class="lbl">Issues</text>
+  <g transform="translate(110,58)">
+    <svg x="0" y="0" width="14" height="14" viewBox="0 0 16 16" fill="#8b949e"><path d="M1.5 3.25a2.25 2.25 0 1 1 3 2.122v5.256a2.251 2.251 0 1 1-1.5 0V5.372A2.25 2.25 0 0 1 1.5 3.25Zm5.677-.177L9.573.677A.25.25 0 0 1 10 .854V2.5h1A2.5 2.5 0 0 1 13.5 5v5.628a2.251 2.251 0 1 1-1.5 0V5a1 1 0 0 0-1-1h-1v1.646a.25.25 0 0 1-.427.177L7.177 3.427a.25.25 0 0 1 0-.354ZM3.75 2.5a.75.75 0 1 0 0 1.5.75.75 0 0 0 0-1.5Zm0 9.5a.75.75 0 1 0 0 1.5.75.75 0 0 0 0-1.5Zm8.25.75a.75.75 0 1 0 1.5 0 .75.75 0 0 0-1.5 0Z"/></svg>
+    <text x="20" y="12" class="val">25</text>
+    <text x="20" y="27" class="lbl">Pull requests</text>
   </g>
-  <g transform="translate(366,52)">
-    <svg x="0" y="0" width="16" height="16" viewBox="0 0 16 16" fill="#8b949e"><path d="M8 2c1.981 0 3.671.992 4.933 2.078 1.27 1.091 2.187 2.345 2.637 3.023a1.62 1.62 0 0 1 0 1.798c-.45.678-1.367 1.932-2.637 3.023C11.67 13.008 9.981 14 8 14c-1.981 0-3.671-.992-4.933-2.078C1.797 10.83.88 9.576.43 8.898a1.62 1.62 0 0 1 0-1.798c.45-.677 1.367-1.931 2.637-3.022C4.33 2.992 6.019 2 8 2ZM1.679 7.932a.12.12 0 0 0 0 .136c.411.622 1.241 1.75 2.366 2.717C5.176 11.758 6.527 12.5 8 12.5c1.473 0 2.825-.742 3.955-1.715 1.124-.967 1.954-2.096 2.366-2.717a.12.12 0 0 0 0-.136c-.412-.621-1.242-1.75-2.366-2.717C10.824 4.242 9.473 3.5 8 3.5c-1.473 0-2.825.742-3.955 1.715-1.124.967-1.954 2.096-2.366 2.717ZM8 10a2 2 0 1 1-.001-3.999A2 2 0 0 1 8 10Z"/></svg>
-    <text x="24" y="13" class="val">1</text>
-    <text x="24" y="30" class="lbl">Reviews</text>
+  <g transform="translate(220,58)">
+    <svg x="0" y="0" width="14" height="14" viewBox="0 0 16 16" fill="#8b949e"><path d="M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3ZM8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z"/></svg>
+    <text x="20" y="12" class="val">7</text>
+    <text x="20" y="27" class="lbl">Issues</text>
+  </g>
+  <g transform="translate(330,58)">
+    <svg x="0" y="0" width="14" height="14" viewBox="0 0 16 16" fill="#8b949e"><path d="M8 2c1.981 0 3.671.992 4.933 2.078 1.27 1.091 2.187 2.345 2.637 3.023a1.62 1.62 0 0 1 0 1.798c-.45.678-1.367 1.932-2.637 3.023C11.67 13.008 9.981 14 8 14c-1.981 0-3.671-.992-4.933-2.078C1.797 10.83.88 9.576.43 8.898a1.62 1.62 0 0 1 0-1.798c.45-.677 1.367-1.931 2.637-3.022C4.33 2.992 6.019 2 8 2ZM1.679 7.932a.12.12 0 0 0 0 .136c.411.622 1.241 1.75 2.366 2.717C5.176 11.758 6.527 12.5 8 12.5c1.473 0 2.825-.742 3.955-1.715 1.124-.967 1.954-2.096 2.366-2.717a.12.12 0 0 0 0-.136c-.412-.621-1.242-1.75-2.366-2.717C10.824 4.242 9.473 3.5 8 3.5c-1.473 0-2.825.742-3.955 1.715-1.124.967-1.954 2.096-2.366 2.717ZM8 10a2 2 0 1 1-.001-3.999A2 2 0 0 1 8 10Z"/></svg>
+    <text x="20" y="12" class="val">1</text>
+    <text x="20" y="27" class="lbl">Reviews</text>
+  </g>
+  <g transform="translate(440,58)">
+    <svg x="0" y="0" width="14" height="14" viewBox="0 0 16 16" fill="#8b949e"><path d="M2 5.5a3.5 3.5 0 1 1 5.898 2.549 5.508 5.508 0 0 1 3.034 4.084.75.75 0 1 1-1.482.235 4 4 0 0 0-7.9 0 .75.75 0 0 1-1.482-.236A5.507 5.507 0 0 1 3.102 8.05 3.493 3.493 0 0 1 2 5.5ZM11 4a3.001 3.001 0 0 1 2.22 5.018 5.01 5.01 0 0 1 2.56 3.012.749.749 0 0 1-.885.954.752.752 0 0 1-.549-.514 3.507 3.507 0 0 0-2.522-2.372.75.75 0 0 1-.574-.73v-.352a.75.75 0 0 1 .416-.672A1.5 1.5 0 0 0 11 5.5.75.75 0 0 1 11 4Zm-5.5-.5a2 2 0 1 0-.001 3.999A2 2 0 0 0 5.5 3.5Z"/></svg>
+    <text x="20" y="12" class="val">1</text>
+    <text x="20" y="27" class="lbl">Collaborators</text>
   </g></g>
-  <line x1="24" y1="240" x2="471" y2="240" stroke="#21262d"/>
-  <text x="24" y="262" class="head">MOST USED LANGUAGES</text>
-  <g transform="translate(24,272)">
-    <clipPath id="langbar"><rect x="0" y="0" width="447" height="8" rx="4"/></clipPath>
-    <g clip-path="url(#langbar)"><rect x="0" y="0" width="136.24845382239226" height="8" fill="#f1e05a"/><rect x="136.24845382239226" y="0" width="85.5367966818325" height="8" fill="#7355dd"/><rect x="221.78525050422476" y="0" width="63.52298977203168" height="8" fill="#3178c6"/><rect x="285.30824027625647" y="0" width="47.86393085232806" height="8" fill="#3572A5"/><rect x="333.1721711285845" y="0" width="30.4389398292435" height="8" fill="#4F5D95"/></g>
-    <g transform="translate(0,20)"><g transform="translate(0,0)"><circle cx="4" cy="4" r="4" fill="#f1e05a"/><text x="14" y="8" class="lbl">JavaScript 30.5%</text></g><g transform="translate(150,0)"><circle cx="4" cy="4" r="4" fill="#7355dd"/><text x="14" y="8" class="lbl">C# 19.1%</text></g><g transform="translate(300,0)"><circle cx="4" cy="4" r="4" fill="#3178c6"/><text x="14" y="8" class="lbl">TypeScript 14.2%</text></g><g transform="translate(0,18)"><circle cx="4" cy="4" r="4" fill="#3572A5"/><text x="14" y="8" class="lbl">Python 10.7%</text></g><g transform="translate(150,18)"><circle cx="4" cy="4" r="4" fill="#4F5D95"/><text x="14" y="8" class="lbl">PHP 6.8%</text></g></g>
+  <line x1="24" y1="236" x2="576" y2="236" stroke="#21262d"/>
+  <text x="24" y="258" class="head">MOST USED LANGUAGES</text>
+  <g transform="translate(24,268)">
+    <clipPath id="langbar"><rect x="0" y="0" width="552" height="8" rx="4"/></clipPath>
+    <g clip-path="url(#langbar)"><rect x="0" y="0" width="338.2539688191222" height="8" fill="#3178c6"/><rect x="338.2539688191222" y="0" width="136.7136533417732" height="8" fill="#f1e05a"/><rect x="474.9676221608954" y="0" width="28.557481874528104" height="8" fill="#e34c26"/><rect x="503.5251040354235" y="0" width="13.948273067092847" height="8" fill="#663399"/><rect x="517.4733771025163" y="0" width="12.893551092804673" height="8" fill="#dea584"/><rect x="530.3669281953211" y="0" width="12.418213458395332" height="8" fill="#4F5D95"/></g>
+    <g transform="translate(0,20)"><g transform="translate(0,0)"><circle cx="4" cy="4" r="4" fill="#3178c6"/><text x="14" y="8" class="lbl">TypeScript 61.3%</text></g><g transform="translate(184,0)"><circle cx="4" cy="4" r="4" fill="#f1e05a"/><text x="14" y="8" class="lbl">JavaScript 24.8%</text></g><g transform="translate(368,0)"><circle cx="4" cy="4" r="4" fill="#e34c26"/><text x="14" y="8" class="lbl">HTML 5.2%</text></g><g transform="translate(0,18)"><circle cx="4" cy="4" r="4" fill="#663399"/><text x="14" y="8" class="lbl">CSS 2.5%</text></g><g transform="translate(184,18)"><circle cx="4" cy="4" r="4" fill="#dea584"/><text x="14" y="8" class="lbl">Rust 2.3%</text></g><g transform="translate(368,18)"><circle cx="4" cy="4" r="4" fill="#4F5D95"/><text x="14" y="8" class="lbl">PHP 2.2%</text></g></g>
   </g>
-  <text x="24" y="340" class="lbl">Last updated · 2026-12-09</text>
+  <text x="24" y="356" class="lbl">Last updated · 2026-12-09</text>
 </svg>
