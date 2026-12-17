@@ -31,7 +31,7 @@
   </g>
   <g transform="translate(220,0)">
     <svg x="0" y="0" width="14" height="14" viewBox="0 0 16 16" fill="#8b949e"><path d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.751.751 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Z"/></svg>
-    <text x="20" y="12" class="val">73</text>
+    <text x="20" y="12" class="val">74</text>
     <text x="20" y="27" class="lbl">Stars</text>
   </g>
   <g transform="translate(330,0)">
@@ -76,5 +76,5 @@
     <g clip-path="url(#langbar)"><rect x="0" y="0" width="213.20193943462456" height="8" fill="#dea584"/><rect x="213.20193943462456" y="0" width="168.8170277949253" height="8" fill="#3178c6"/><rect x="382.01896722954984" y="0" width="70.07200378278937" height="8" fill="#f1e05a"/><rect x="452.0909710123392" y="0" width="34.731959199100636" height="8" fill="#7355dd"/><rect x="486.8229302114398" y="0" width="33.703952282602515" height="8" fill="#3572A5"/><rect x="520.5268824940423" y="0" width="17.57662192863846" height="8" fill="#e34c26"/></g>
     <g transform="translate(0,20)"><g transform="translate(0,0)"><circle cx="4" cy="4" r="4" fill="#dea584"/><text x="14" y="8" class="lbl">Rust 38.6%</text></g><g transform="translate(184,0)"><circle cx="4" cy="4" r="4" fill="#3178c6"/><text x="14" y="8" class="lbl">TypeScript 30.6%</text></g><g transform="translate(368,0)"><circle cx="4" cy="4" r="4" fill="#f1e05a"/><text x="14" y="8" class="lbl">JavaScript 12.7%</text></g><g transform="translate(0,18)"><circle cx="4" cy="4" r="4" fill="#7355dd"/><text x="14" y="8" class="lbl">C# 6.3%</text></g><g transform="translate(184,18)"><circle cx="4" cy="4" r="4" fill="#3572A5"/><text x="14" y="8" class="lbl">Python 6.1%</text></g><g transform="translate(368,18)"><circle cx="4" cy="4" r="4" fill="#e34c26"/><text x="14" y="8" class="lbl">HTML 3.2%</text></g></g>
   </g>
-  <text x="24" y="356" class="lbl">Last updated · 2026-12-17 15:06:25 UTC</text>
+  <text x="24" y="356" class="lbl">Last updated · 2026-12-17 16:30:26 UTC</text>
 </svg>
