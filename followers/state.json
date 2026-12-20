@@ -1,6 +1,6 @@
 {
  "version": 1,
- "total": 34,
+ "total": 35,
  "followers": {
   "ArturoJM0A1": {
    "login": "ArturoJM0A1",
@@ -443,9 +443,23 @@
     "joined": "2026-01-27"
    },
    "since": "2026-12-20T12:55:22.925Z"
+  },
+  "rogerskyle0506-ui": {
+   "login": "rogerskyle0506-ui",
+   "name": "Rabbit Productions",
+   "bio": "Rabbit | Software Architect & System Analyst\r\n\r\nOperating quietly behind the scenes, I bridge the gap between reverse engineering and digital media interfaces.",
+   "avatarUrl": "https://avatars.githubusercontent.com/u/330663733?s=128&u=9bc073297d22ebd1e9e2761126a3948f35d0f3ec&v=4",
+   "stats": {
+    "followers": 4,
+    "following": 20,
+    "repos": 5,
+    "joined": "2026-09-18"
+   },
+   "since": "2026-12-20T13:35:21.216Z"
   }
  },
  "order": [
+  "rogerskyle0506-ui",
   "ArturoJM0A1",
   "huanchain",
   "raxwqx",
@@ -482,9 +496,9 @@
   "bxat01sec-dev"
  ],
  "hashes": {
-  "recent-followers.svg": "54adac4250c950d687895eb75f6f1ee6e61cffd5",
-  "followers/README.md": "fcd4bbbb63afe7abc7800b571d7053ea88ab779a",
-  "followers/names.md": "535b86ade32b7e2d5aa5d689af4630e140cbcaff",
+  "recent-followers.svg": "731387093307eed379e32cf167a3172e07e497e1",
+  "followers/README.md": "7979b340bd52a50d19a5a0d344b38d46e7445769",
+  "followers/names.md": "633131a608d96d97e3465f72ed44a70cf0528224",
   "followers/assets/btn-all.svg": "c9bc79a5c0c297be6f46be1c9abc98326fa72c59",
   "followers/assets/btn-pictures.svg": "11a0ad938703a723d168a4e49fc380ec1401ab6b",
   "followers/assets/btn-names.svg": "70fa4d7a592ff09c45c5807ac2d54dedabf82c17"
