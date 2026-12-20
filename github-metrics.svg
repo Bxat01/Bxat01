@@ -46,7 +46,7 @@
   </g>
   <g transform="translate(0,58)">
     <svg x="0" y="0" width="14" height="14" viewBox="0 0 16 16" fill="#8b949e"><path d="M11.93 8.5a4.002 4.002 0 0 1-7.86 0H.75a.75.75 0 0 1 0-1.5h3.32a4.002 4.002 0 0 1 7.86 0h3.32a.75.75 0 0 1 0 1.5Zm-1.43-.75a2.5 2.5 0 1 0-5 0 2.5 2.5 0 0 0 5 0Z"/></svg>
-    <text x="20" y="12" class="val">1k</text>
+    <text x="20" y="12" class="val">1.1k</text>
     <text x="20" y="27" class="lbl">Commits</text>
   </g>
   <g transform="translate(110,58)">
@@ -76,5 +76,5 @@
     <g clip-path="url(#langbar)"><rect x="0" y="0" width="215.3872982232051" height="8" fill="#dea584"/><rect x="215.3872982232051" y="0" width="169.69853132515416" height="8" fill="#3178c6"/><rect x="385.08582954835924" y="0" width="67.98918317483395" height="8" fill="#f1e05a"/><rect x="453.0750127231932" y="0" width="35.0879681194775" height="8" fill="#7355dd"/><rect x="488.1629808426707" y="0" width="34.049423944473915" height="8" fill="#3572A5"/><rect x="522.2124047871446" y="0" width="17.743994384139878" height="8" fill="#e34c26"/></g>
     <g transform="translate(0,20)"><g transform="translate(0,0)"><circle cx="4" cy="4" r="4" fill="#dea584"/><text x="14" y="8" class="lbl">Rust 39.0%</text></g><g transform="translate(184,0)"><circle cx="4" cy="4" r="4" fill="#3178c6"/><text x="14" y="8" class="lbl">TypeScript 30.7%</text></g><g transform="translate(368,0)"><circle cx="4" cy="4" r="4" fill="#f1e05a"/><text x="14" y="8" class="lbl">JavaScript 12.3%</text></g><g transform="translate(0,18)"><circle cx="4" cy="4" r="4" fill="#7355dd"/><text x="14" y="8" class="lbl">C# 6.4%</text></g><g transform="translate(184,18)"><circle cx="4" cy="4" r="4" fill="#3572A5"/><text x="14" y="8" class="lbl">Python 6.2%</text></g><g transform="translate(368,18)"><circle cx="4" cy="4" r="4" fill="#e34c26"/><text x="14" y="8" class="lbl">HTML 3.2%</text></g></g>
   </g>
-  <text x="24" y="356" class="lbl">Last updated · 2026-12-20 15:09:19 UTC</text>
+  <text x="24" y="356" class="lbl">Last updated · 2026-12-20 15:10:18 UTC</text>
 </svg>
