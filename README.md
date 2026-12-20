@@ -8,3 +8,14 @@
 <p align="center">
   <img src="/github-metrics.svg" alt="Metrics" width="100%">
 </p>
+
+<!-- FOLLOWERS:START -->
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Bxat01/Bxat01/main/recent-followers.svg?v=54adac42" alt="Recent followers" width="100%">
+</p>
+<p align="center">
+  <a href="https://github.com/Bxat01/Bxat01/blob/main/followers/README.md"><img src="https://raw.githubusercontent.com/Bxat01/Bxat01/main/followers/assets/btn-all.svg" alt="View all followers" height="40"></a>
+  <a href="https://github.com/Bxat01/Bxat01/tree/main/followers/avatars"><img src="https://raw.githubusercontent.com/Bxat01/Bxat01/main/followers/assets/btn-pictures.svg" alt="View pictures" height="40"></a>
+  <a href="https://github.com/Bxat01/Bxat01/blob/main/followers/names.md"><img src="https://raw.githubusercontent.com/Bxat01/Bxat01/main/followers/assets/btn-names.svg" alt="View names" height="40"></a>
+</p>
+<!-- FOLLOWERS:END -->
