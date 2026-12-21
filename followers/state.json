@@ -41,19 +41,6 @@
    },
    "since": "2026-12-20T12:55:22.925Z"
   },
-  "projectx667": {
-   "login": "projectx667",
-   "name": "ProjectX",
-   "bio": "Solo developer, check out my latest project",
-   "avatarUrl": "https://avatars.githubusercontent.com/u/258091686?s=128&u=16a1535cae319001672f899150e67e8251b58e95&v=4",
-   "stats": {
-    "followers": 585,
-    "following": 6699,
-    "repos": 1,
-    "joined": "2026-01-29"
-   },
-   "since": "2026-12-20T12:55:22.925Z"
-  },
   "EimanTahir027": {
    "login": "EimanTahir027",
    "name": "EIMAN TAHIR",
@@ -103,19 +90,6 @@
     "following": 1,
     "repos": 2,
     "joined": "2026-08-26"
-   },
-   "since": "2026-12-20T12:55:22.925Z"
-  },
-  "Sumersingpatil2694": {
-   "login": "Sumersingpatil2694",
-   "name": "Sumersing Patil",
-   "bio": "Data Analyst | Python • SQL • Machine Learning\r\nBuilt Data Analysis & ML Projects\r\nInterested in Data Analysis & AI-ML Roles\r\nOpen to Entry-Level Opportunities",
-   "avatarUrl": "https://avatars.githubusercontent.com/u/121796367?s=128&u=4ffa7eb522be3833093a1ddd4fc05e12014b36b5&v=4",
-   "stats": {
-    "followers": 3159,
-    "following": 1897,
-    "repos": 14,
-    "joined": "2023-01-02"
    },
    "since": "2026-12-20T12:55:22.925Z"
   },
@@ -469,20 +443,46 @@
     "joined": "2024-10-06"
    },
    "since": "2026-12-20T15:08:52.338Z"
+  },
+  "kiaashkan": {
+   "login": "kiaashkan",
+   "name": "KiA Ashkan",
+   "bio": "IT Engineer · Help Desk Specialist · C#",
+   "avatarUrl": "https://avatars.githubusercontent.com/u/161665236?s=128&u=f97f960799b6dfdb54c165a82999d6e6b2c60aee&v=4",
+   "stats": {
+    "followers": 199,
+    "following": 525,
+    "repos": 6,
+    "joined": "2024-02-29"
+   },
+   "since": "2026-12-21T14:48:41.442Z"
+  },
+  "rayzien": {
+   "login": "rayzien",
+   "name": "Ray",
+   "bio": "Automation is peak>>",
+   "avatarUrl": "https://avatars.githubusercontent.com/u/328525664?s=128&u=4fc5f20734fef2de6b451a257dae2e546b42fb61&v=4",
+   "stats": {
+    "followers": 940,
+    "following": 3486,
+    "repos": 39,
+    "joined": "2026-09-12"
+   },
+   "since": "2026-12-21T14:48:41.442Z"
   }
  },
  "order": [
+  "kiaashkan",
+  "rayzien",
   "Adiiii-i",
   "rogerskyle0506-ui",
   "ArturoJM0A1",
   "huanchain",
   "raxwqx",
-  "projectx667",
   "EimanTahir027",
   "mwakidenis1",
   "md-abu-kayser",
   "evccnxhc-commits",
-  "Sumersingpatil2694",
   "gamemann",
   "Malaybhai11",
   "woodland744",
@@ -510,9 +510,9 @@
   "bxat01sec-dev"
  ],
  "hashes": {
-  "recent-followers.svg": "121f088fe1d30a9290e8eb7e89d49d09abb20b51",
-  "followers/README.md": "c03fb4f382aa1200d84dd6be8885ba18c8cdb336",
-  "followers/names.md": "42ad00162ba04c16cf81130ab9ec0d0e1e8708f6",
+  "recent-followers.svg": "f580078f3a7587e9fae525cd9e1e3b7c01b1b369",
+  "followers/README.md": "79cf8892df644b3f0cc5d6e769f505943c89ede4",
+  "followers/names.md": "995c1f3d6425b3e2e715cb51c6c7fb357cfde62d",
   "followers/assets/btn-all.svg": "c9bc79a5c0c297be6f46be1c9abc98326fa72c59",
   "followers/assets/btn-pictures.svg": "11a0ad938703a723d168a4e49fc380ec1401ab6b",
   "followers/assets/btn-names.svg": "70fa4d7a592ff09c45c5807ac2d54dedabf82c17"
