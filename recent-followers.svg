@@ -11,7 +11,7 @@
   <rect width="900" height="262" rx="14" fill="#050505"/>
   <rect x=".5" y=".5" width="899" height="261" rx="14" fill="none" stroke="url(#g)" stroke-opacity=".55"/>
   <text class="hd" x="32" y="44">RECENT FOLLOWERS</text>
-  <text class="ct" x="868" y="44">36 total</text>
+  <text class="ct" x="868" y="44">35 total</text>
   <line x1="32" y1="58" x2="868" y2="58" stroke="#1c1c22"/>
   <clipPath id="c0"><circle cx="115.6" cy="128" r="50"/></clipPath>
   <circle class="ring" style="animation-delay:0.0s" cx="115.6" cy="128" r="56" fill="none" stroke="url(#g)" stroke-width="3"/>

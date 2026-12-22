@@ -1,6 +1,6 @@
 {
  "version": 1,
- "total": 36,
+ "total": 35,
  "followers": {
   "ArturoJM0A1": {
    "login": "ArturoJM0A1",
@@ -103,19 +103,6 @@
     "following": 98714,
     "repos": 145,
     "joined": "2014-01-26"
-   },
-   "since": "2026-12-20T12:55:22.925Z"
-  },
-  "Malaybhai11": {
-   "login": "Malaybhai11",
-   "name": "Malay Raval",
-   "bio": "I Build Software Systems, Not just code",
-   "avatarUrl": "https://avatars.githubusercontent.com/u/191013310?s=128&u=7dce14bf83a9f4db5191004b355cbab7612d624d&v=4",
-   "stats": {
-    "followers": 1347,
-    "following": 712,
-    "repos": 57,
-    "joined": "2024-12-08"
    },
    "since": "2026-12-20T12:55:22.925Z"
   },
@@ -484,7 +471,6 @@
   "md-abu-kayser",
   "evccnxhc-commits",
   "gamemann",
-  "Malaybhai11",
   "woodland744",
   "mohamedelmougy",
   "salikhussain593-code",
@@ -510,9 +496,9 @@
   "bxat01sec-dev"
  ],
  "hashes": {
-  "recent-followers.svg": "f580078f3a7587e9fae525cd9e1e3b7c01b1b369",
-  "followers/README.md": "79cf8892df644b3f0cc5d6e769f505943c89ede4",
-  "followers/names.md": "995c1f3d6425b3e2e715cb51c6c7fb357cfde62d",
+  "recent-followers.svg": "f46dae7d98b90039c798f6f7b086c577d8393676",
+  "followers/README.md": "f5af27406db1d8e0cd1742d7807c813e91271b1b",
+  "followers/names.md": "f0663ffad7e52eaeb8df1ab9ca22d505409ca8bc",
   "followers/assets/btn-all.svg": "c9bc79a5c0c297be6f46be1c9abc98326fa72c59",
   "followers/assets/btn-pictures.svg": "11a0ad938703a723d168a4e49fc380ec1401ab6b",
   "followers/assets/btn-names.svg": "70fa4d7a592ff09c45c5807ac2d54dedabf82c17"
