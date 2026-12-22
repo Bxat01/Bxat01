@@ -1,4 +1,4 @@
-# HEAD OF AI
+# Huan Capital
 
 <img src="../avatars/huanchain.png" width="120" height="120" alt="huanchain">
 
@@ -6,6 +6,6 @@
 
 | Followers | Following | Public repos | Joined |
 |---:|---:|---:|---|
-| 1259 | 89654 | 188 | 2015-06-23 |
+| 1272 | 90567 | 188 | 2015-06-23 |
 
 _Tracked since 2026-12-20_ · [← All followers](../README.md)

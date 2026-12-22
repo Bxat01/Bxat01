@@ -9,7 +9,7 @@
 | 3 | Adi | [@Adiiii-i](https://github.com/Adiiii-i) | [stats](profiles/Adiiii-i.md) |
 | 4 | Rabbit Productions | [@rogerskyle0506-ui](https://github.com/rogerskyle0506-ui) | [stats](profiles/rogerskyle0506-ui.md) |
 | 5 | Arturo Juárez Monroy | [@ArturoJM0A1](https://github.com/ArturoJM0A1) | [stats](profiles/ArturoJM0A1.md) |
-| 6 | HEAD OF AI | [@huanchain](https://github.com/huanchain) | [stats](profiles/huanchain.md) |
+| 6 | Huan Capital | [@huanchain](https://github.com/huanchain) | [stats](profiles/huanchain.md) |
 | 7 | 𝐒𝐭𝐲𝐱HQ | [@raxwqx](https://github.com/raxwqx) | [stats](profiles/raxwqx.md) |
 | 8 | EIMAN TAHIR | [@EimanTahir027](https://github.com/EimanTahir027) | [stats](profiles/EimanTahir027.md) |
 | 9 | — | [@mwakidenis1](https://github.com/mwakidenis1) | [stats](profiles/mwakidenis1.md) |
