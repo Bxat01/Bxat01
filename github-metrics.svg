@@ -36,7 +36,7 @@
   </g>
   <g transform="translate(330,0)">
     <svg x="0" y="0" width="14" height="14" viewBox="0 0 16 16" fill="#8b949e"><path d="M2 5.5a3.5 3.5 0 1 1 5.898 2.549 5.508 5.508 0 0 1 3.034 4.084.75.75 0 1 1-1.482.235 4 4 0 0 0-7.9 0 .75.75 0 0 1-1.482-.236A5.507 5.507 0 0 1 3.102 8.05 3.493 3.493 0 0 1 2 5.5ZM11 4a3.001 3.001 0 0 1 2.22 5.018 5.01 5.01 0 0 1 2.56 3.012.749.749 0 0 1-.885.954.752.752 0 0 1-.549-.514 3.507 3.507 0 0 0-2.522-2.372.75.75 0 0 1-.574-.73v-.352a.75.75 0 0 1 .416-.672A1.5 1.5 0 0 0 11 5.5.75.75 0 0 1 11 4Zm-5.5-.5a2 2 0 1 0-.001 3.999A2 2 0 0 0 5.5 3.5Z"/></svg>
-    <text x="20" y="12" class="val">34</text>
+    <text x="20" y="12" class="val">35</text>
     <text x="20" y="27" class="lbl">Followers</text>
   </g>
   <g transform="translate(440,0)">
@@ -76,5 +76,5 @@
     <g clip-path="url(#langbar)"><rect x="0" y="0" width="217.301199598843" height="8" fill="#dea584"/><rect x="217.301199598843" y="0" width="171.20644871501975" height="8" fill="#3178c6"/><rect x="388.5076483138628" y="0" width="68.59332553736066" height="8" fill="#f1e05a"/><rect x="457.10097385122344" y="0" width="35.399754891521106" height="8" fill="#7355dd"/><rect x="492.50072874274457" y="0" width="34.351982358384994" height="8" fill="#3572A5"/><rect x="526.8527111011296" y="0" width="13.17151281882495" height="8" fill="#e34c26"/></g>
     <g transform="translate(0,20)"><g transform="translate(0,0)"><circle cx="4" cy="4" r="4" fill="#dea584"/><text x="14" y="8" class="lbl">Rust 39.4%</text></g><g transform="translate(184,0)"><circle cx="4" cy="4" r="4" fill="#3178c6"/><text x="14" y="8" class="lbl">TypeScript 31.0%</text></g><g transform="translate(368,0)"><circle cx="4" cy="4" r="4" fill="#f1e05a"/><text x="14" y="8" class="lbl">JavaScript 12.4%</text></g><g transform="translate(0,18)"><circle cx="4" cy="4" r="4" fill="#7355dd"/><text x="14" y="8" class="lbl">C# 6.4%</text></g><g transform="translate(184,18)"><circle cx="4" cy="4" r="4" fill="#3572A5"/><text x="14" y="8" class="lbl">Python 6.2%</text></g><g transform="translate(368,18)"><circle cx="4" cy="4" r="4" fill="#e34c26"/><text x="14" y="8" class="lbl">HTML 2.4%</text></g></g>
   </g>
-  <text x="24" y="356" class="lbl">Last updated · 2026-12-23 04:40:54 UTC</text>
+  <text x="24" y="356" class="lbl">Last updated · 2026-12-23 11:45:56 UTC</text>
 </svg>
