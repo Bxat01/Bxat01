@@ -1,6 +1,6 @@
 {
  "version": 1,
- "total": 35,
+ "total": 34,
  "followers": {
   "ArturoJM0A1": {
    "login": "ArturoJM0A1",
@@ -418,19 +418,6 @@
    },
    "since": "2026-12-20T13:35:21.216Z"
   },
-  "Adiiii-i": {
-   "login": "Adiiii-i",
-   "name": "Adi",
-   "bio": "Turning ☕ into code • AI/ML explorer 🤖 • Breaking things till they work 🚀 • Capturing life 📸 • Spiking stress away 🏐",
-   "avatarUrl": "https://avatars.githubusercontent.com/u/184000712?s=128&u=d1b205a98bf1f3cc50e47636d390cbce9fd73b4a&v=4",
-   "stats": {
-    "followers": 80,
-    "following": 190,
-    "repos": 21,
-    "joined": "2024-10-06"
-   },
-   "since": "2026-12-20T15:08:52.338Z"
-  },
   "kiaashkan": {
    "login": "kiaashkan",
    "name": "KiA Ashkan",
@@ -461,7 +448,6 @@
  "order": [
   "kiaashkan",
   "rayzien",
-  "Adiiii-i",
   "rogerskyle0506-ui",
   "ArturoJM0A1",
   "huanchain",
@@ -496,9 +482,9 @@
   "bxat01sec-dev"
  ],
  "hashes": {
-  "recent-followers.svg": "f46dae7d98b90039c798f6f7b086c577d8393676",
-  "followers/README.md": "f5af27406db1d8e0cd1742d7807c813e91271b1b",
-  "followers/names.md": "fa0471b1e316b1ed54504fc32949ce3655aa1428",
+  "recent-followers.svg": "a5897f3c739f66fbc58b4ef74fc7779859dec4f0",
+  "followers/README.md": "88154d1d2b033d1ab3633cb3fc91cb1289099b10",
+  "followers/names.md": "5921784580e1562df3ef6310bd280b15cb417f65",
   "followers/assets/btn-all.svg": "c9bc79a5c0c297be6f46be1c9abc98326fa72c59",
   "followers/assets/btn-pictures.svg": "11a0ad938703a723d168a4e49fc380ec1401ab6b",
   "followers/assets/btn-names.svg": "70fa4d7a592ff09c45c5807ac2d54dedabf82c17"
