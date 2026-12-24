@@ -11,7 +11,7 @@
 
 <!-- FOLLOWERS:START -->
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Bxat01/Bxat01/main/recent-followers.svg?v=d96beebe" alt="Recent followers" width="100%">
+  <img src="https://raw.githubusercontent.com/Bxat01/Bxat01/main/recent-followers.svg?v=8cc3e016" alt="Recent followers" width="100%">
 </p>
 <p align="center">
   <a href="https://github.com/Bxat01/Bxat01/blob/main/followers/README.md"><img src="https://raw.githubusercontent.com/Bxat01/Bxat01/main/followers/assets/btn-all.svg" alt="View all followers" height="40"></a>
