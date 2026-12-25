@@ -6,7 +6,7 @@
 |---:|---|---|---|
 | 1 | \_s4ntrx | [@s4ntrx](https://github.com/s4ntrx) | [stats](profiles/s4ntrx.md) |
 | 2 | Saghar Sadeqi | [@sghr-sdqi](https://github.com/sghr-sdqi) | [stats](profiles/sghr-sdqi.md) |
-| 3 | KiA Ashkan | [@kiaashkan](https://github.com/kiaashkan) | [stats](profiles/kiaashkan.md) |
+| 3 | KiA Ashkan \(کیا اشکان\) | [@kiaashkan](https://github.com/kiaashkan) | [stats](profiles/kiaashkan.md) |
 | 4 | Ray | [@rayzien](https://github.com/rayzien) | [stats](profiles/rayzien.md) |
 | 5 | Rabbit Productions | [@rogerskyle0506-ui](https://github.com/rogerskyle0506-ui) | [stats](profiles/rogerskyle0506-ui.md) |
 | 6 | Arturo Juárez Monroy | [@ArturoJM0A1](https://github.com/ArturoJM0A1) | [stats](profiles/ArturoJM0A1.md) |
