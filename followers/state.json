@@ -1,6 +1,6 @@
 {
  "version": 1,
- "total": 36,
+ "total": 37,
  "followers": {
   "ArturoJM0A1": {
    "login": "ArturoJM0A1",
@@ -469,9 +469,23 @@
     "joined": "2026-09-13"
    },
    "since": "2026-12-24T17:07:57.565Z"
+  },
+  "IDouble": {
+   "login": "IDouble",
+   "name": "Alp ₿📈🚀🌕",
+   "bio": "🗽 Be greedy when others are fearful and be fearful when others are greedy ☕️ Full-Stack 🖥💻📱⌚️ Finance, Crypto ⛓ (Blockchain, Smart contracts etc.)",
+   "avatarUrl": "https://avatars.githubusercontent.com/u/18186995?s=128&u=360d9f1df55afcc7902aa0a24bdf6d9618ea2b5f&v=4",
+   "stats": {
+    "followers": 63956,
+    "following": 618059,
+    "repos": 61,
+    "joined": "2016-03-31"
+   },
+   "since": "2026-12-26T17:43:56.453Z"
   }
  },
  "order": [
+  "IDouble",
   "s4ntrx",
   "sghr-sdqi",
   "kiaashkan",
@@ -510,9 +524,9 @@
   "bxat01sec-dev"
  ],
  "hashes": {
-  "recent-followers.svg": "8cc3e01654dcbddf3d93e006baea95700a83caf7",
-  "followers/README.md": "f58a9cf62065f58e07b03897de493da342fea7e9",
-  "followers/names.md": "9dfe1d432fe0588eb4e67e0674f8eb59ed210442",
+  "recent-followers.svg": "69687525ccdc40541f847bb8d209a22c8d435940",
+  "followers/README.md": "f5fc99392115c5ce8be3a901fb4edc741237aae8",
+  "followers/names.md": "485ee05348a6435e8fa20f48b0d2a5afa7e2a2c3",
   "followers/assets/btn-all.svg": "c9bc79a5c0c297be6f46be1c9abc98326fa72c59",
   "followers/assets/btn-pictures.svg": "11a0ad938703a723d168a4e49fc380ec1401ab6b",
   "followers/assets/btn-names.svg": "70fa4d7a592ff09c45c5807ac2d54dedabf82c17"
