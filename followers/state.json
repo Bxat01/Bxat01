@@ -1,6 +1,6 @@
 {
  "version": 1,
- "total": 37,
+ "total": 38,
  "followers": {
   "ArturoJM0A1": {
    "login": "ArturoJM0A1",
@@ -482,9 +482,23 @@
     "joined": "2016-03-31"
    },
    "since": "2026-12-26T17:43:56.453Z"
+  },
+  "chiissuu": {
+   "login": "chiissuu",
+   "name": "Jesús León Romero Atienza",
+   "bio": "Software Engineering Student | Full-Stack Development | Systems Programming | Data Science",
+   "avatarUrl": "https://avatars.githubusercontent.com/u/197732498?s=128&u=3d7c552e7b4dcad2a05fa7db43bc0be77f2d11c6&v=4",
+   "stats": {
+    "followers": 961,
+    "following": 1551,
+    "repos": 27,
+    "joined": "2025-02-04"
+   },
+   "since": "2026-12-26T21:32:29.550Z"
   }
  },
  "order": [
+  "chiissuu",
   "IDouble",
   "s4ntrx",
   "sghr-sdqi",
@@ -524,9 +538,9 @@
   "bxat01sec-dev"
  ],
  "hashes": {
-  "recent-followers.svg": "69687525ccdc40541f847bb8d209a22c8d435940",
-  "followers/README.md": "f5fc99392115c5ce8be3a901fb4edc741237aae8",
-  "followers/names.md": "485ee05348a6435e8fa20f48b0d2a5afa7e2a2c3",
+  "recent-followers.svg": "c0b8b2bfb70cf69ac1f23a80a22ae18c2859e4cb",
+  "followers/README.md": "571bd242d36ca1df5567c826c5907eed5d679c52",
+  "followers/names.md": "8192deb2fc72574cefbf43aa4da7d3dc09e4776e",
   "followers/assets/btn-all.svg": "c9bc79a5c0c297be6f46be1c9abc98326fa72c59",
   "followers/assets/btn-pictures.svg": "11a0ad938703a723d168a4e49fc380ec1401ab6b",
   "followers/assets/btn-names.svg": "70fa4d7a592ff09c45c5807ac2d54dedabf82c17"
