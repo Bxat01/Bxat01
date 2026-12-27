@@ -1,6 +1,6 @@
 {
  "version": 1,
- "total": 42,
+ "total": 43,
  "followers": {
   "ArturoJM0A1": {
    "login": "ArturoJM0A1",
@@ -547,9 +547,23 @@
     "joined": "2024-11-04"
    },
    "since": "2026-12-27T08:17:01.104Z"
+  },
+  "buildlabs-io": {
+   "login": "buildlabs-io",
+   "name": "",
+   "bio": "",
+   "avatarUrl": "https://avatars.githubusercontent.com/u/33724031?s=128&u=9fe1730ff913936a464f5d96a4b0f65775c2f9fc&v=4",
+   "stats": {
+    "followers": 7492,
+    "following": 12605,
+    "repos": 6,
+    "joined": "2017-11-16"
+   },
+   "since": "2026-12-27T09:50:31.638Z"
   }
  },
  "order": [
+  "buildlabs-io",
   "orayyilmaz16",
   "NHTanvir",
   "sungeer",
@@ -594,9 +608,9 @@
   "bxat01sec-dev"
  ],
  "hashes": {
-  "recent-followers.svg": "533be75ff3fca36bce32fbfe1742648dfd470325",
-  "followers/README.md": "e8c6db2c37ebbe68c49d39753f0e932a192c1381",
-  "followers/names.md": "55bd1ed1e23cc83b8e1835cb912dd922fca7eb2c",
+  "recent-followers.svg": "715b2e9b4ca2b8d164a26ff6c2af039789461d7a",
+  "followers/README.md": "78c56b4a459645bf141adc7027587399116436ea",
+  "followers/names.md": "5808b5d9d1c4190bb4cb0eb790a6287ca87df899",
   "followers/assets/btn-all.svg": "c9bc79a5c0c297be6f46be1c9abc98326fa72c59",
   "followers/assets/btn-pictures.svg": "11a0ad938703a723d168a4e49fc380ec1401ab6b",
   "followers/assets/btn-names.svg": "70fa4d7a592ff09c45c5807ac2d54dedabf82c17"
