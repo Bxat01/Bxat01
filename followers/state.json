@@ -1,6 +1,6 @@
 {
  "version": 1,
- "total": 39,
+ "total": 40,
  "followers": {
   "ArturoJM0A1": {
    "login": "ArturoJM0A1",
@@ -508,9 +508,23 @@
     "joined": "2021-07-08"
    },
    "since": "2026-12-26T23:21:31.524Z"
+  },
+  "sungeer": {
+   "login": "sungeer",
+   "name": "Geer Sun",
+   "bio": "create tools for creators",
+   "avatarUrl": "https://avatars.githubusercontent.com/u/26924670?s=128&u=5d41b5ead1dec73e0de1e1f618427a796d448057&v=4",
+   "stats": {
+    "followers": 16570,
+    "following": 91,
+    "repos": 24,
+    "joined": "2017-04-05"
+   },
+   "since": "2026-12-27T02:40:03.265Z"
   }
  },
  "order": [
+  "sungeer",
   "NazmusSayad",
   "chiissuu",
   "IDouble",
@@ -552,9 +566,9 @@
   "bxat01sec-dev"
  ],
  "hashes": {
-  "recent-followers.svg": "d8aea3dcd084eaf521f3da2e950ed46ef4f5e0b2",
-  "followers/README.md": "b22f71ed09802ef2a01da8a80f6e4b890d32ec0e",
-  "followers/names.md": "3356d2b3b110d1af6420306c0107ecc7a496f097",
+  "recent-followers.svg": "5f59ebd8cbffc74689c988ff0f2596ffbc71aba1",
+  "followers/README.md": "d8c6590dddb39477d38ed4298e2a07b7f5835add",
+  "followers/names.md": "8caed18aa0bfdce5bc6e678e91449f49ea953bd8",
   "followers/assets/btn-all.svg": "c9bc79a5c0c297be6f46be1c9abc98326fa72c59",
   "followers/assets/btn-pictures.svg": "11a0ad938703a723d168a4e49fc380ec1401ab6b",
   "followers/assets/btn-names.svg": "70fa4d7a592ff09c45c5807ac2d54dedabf82c17"
