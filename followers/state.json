@@ -1,6 +1,6 @@
 {
  "version": 1,
- "total": 41,
+ "total": 42,
  "followers": {
   "ArturoJM0A1": {
    "login": "ArturoJM0A1",
@@ -534,9 +534,23 @@
     "joined": "2018-02-02"
    },
    "since": "2026-12-27T08:16:33.175Z"
+  },
+  "orayyilmaz16": {
+   "login": "orayyilmaz16",
+   "name": "Oray Yılmaz",
+   "bio": "QA Tester at Masqot.co | Full-Stack/AI-Assisted Developer",
+   "avatarUrl": "https://avatars.githubusercontent.com/u/187287231?s=128&u=49f69f5cc5f53f2dbbd46105cb8af94b6170bba2&v=4",
+   "stats": {
+    "followers": 165,
+    "following": 423,
+    "repos": 17,
+    "joined": "2024-11-04"
+   },
+   "since": "2026-12-27T08:17:01.104Z"
   }
  },
  "order": [
+  "orayyilmaz16",
   "NHTanvir",
   "sungeer",
   "NazmusSayad",
@@ -580,9 +594,9 @@
   "bxat01sec-dev"
  ],
  "hashes": {
-  "recent-followers.svg": "258a08ca50120a2833e7661635a93824fc335da1",
-  "followers/README.md": "be4fad862657f83ae096e10326ac10aa06c912ba",
-  "followers/names.md": "c894e5bc5d1c4a27bdc7c49ea51244e386d168c9",
+  "recent-followers.svg": "533be75ff3fca36bce32fbfe1742648dfd470325",
+  "followers/README.md": "e8c6db2c37ebbe68c49d39753f0e932a192c1381",
+  "followers/names.md": "55bd1ed1e23cc83b8e1835cb912dd922fca7eb2c",
   "followers/assets/btn-all.svg": "c9bc79a5c0c297be6f46be1c9abc98326fa72c59",
   "followers/assets/btn-pictures.svg": "11a0ad938703a723d168a4e49fc380ec1401ab6b",
   "followers/assets/btn-names.svg": "70fa4d7a592ff09c45c5807ac2d54dedabf82c17"
