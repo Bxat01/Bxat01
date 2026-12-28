@@ -6,6 +6,6 @@
 
 | Followers | Following | Public repos | Joined |
 |---:|---:|---:|---|
-| 191 | 449 | 17 | 2024-11-04 |
+| 190 | 449 | 17 | 2024-11-04 |
 
 _Tracked since 2026-12-27_ · [← All followers](../README.md)
