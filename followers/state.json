@@ -1,6 +1,6 @@
 {
  "version": 1,
- "total": 44,
+ "total": 45,
  "followers": {
   "ArturoJM0A1": {
    "login": "ArturoJM0A1",
@@ -573,9 +573,23 @@
     "joined": "2014-03-16"
    },
    "since": "2026-12-28T05:16:56.233Z"
+  },
+  "bmxv": {
+   "login": "bmxv",
+   "name": "Brian Miller",
+   "bio": "",
+   "avatarUrl": "https://avatars.githubusercontent.com/u/366734860?s=128&u=9a54f6f3aa75bf0c8f7df71b672912806db330be&v=4",
+   "stats": {
+    "followers": 3020,
+    "following": 30461,
+    "repos": 2,
+    "joined": "2026-12-08"
+   },
+   "since": "2026-12-28T18:33:29.578Z"
   }
  },
  "order": [
+  "bmxv",
   "seehiong",
   "buildlabs-io",
   "orayyilmaz16",
@@ -622,9 +636,9 @@
   "bxat01sec-dev"
  ],
  "hashes": {
-  "recent-followers.svg": "8f0edac4378e5f9f26420fa654c7d21a7b2420ac",
-  "followers/README.md": "0ca7a64a8f59c46b9504c7b2d3d48f8c40f670a4",
-  "followers/names.md": "2d01c06a21051c665e6d4ae1cf7f48b5a82c736f",
+  "recent-followers.svg": "aae0b03c356cd5c39effd1f0c9f27825b2d7946d",
+  "followers/README.md": "a05e50cacdf99feb6f62f928c13a2dfe1fb88cc9",
+  "followers/names.md": "964123c53eee83b162518828f9b80b6e15f7f3ef",
   "followers/assets/btn-all.svg": "c9bc79a5c0c297be6f46be1c9abc98326fa72c59",
   "followers/assets/btn-pictures.svg": "11a0ad938703a723d168a4e49fc380ec1401ab6b",
   "followers/assets/btn-names.svg": "70fa4d7a592ff09c45c5807ac2d54dedabf82c17"
