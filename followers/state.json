@@ -1,6 +1,6 @@
 {
  "version": 1,
- "total": 52,
+ "total": 53,
  "followers": {
   "ArturoJM0A1": {
    "login": "ArturoJM0A1",
@@ -677,9 +677,23 @@
     "joined": "2018-09-23"
    },
    "since": "2027-01-01T16:49:01.070Z"
+  },
+  "Gmfu32": {
+   "login": "Gmfu32",
+   "name": "Ammar Ibrahim",
+   "bio": "",
+   "avatarUrl": "https://avatars.githubusercontent.com/u/177714593?s=128&u=40faba5433a0a292356efa33ebcf488e5ecca122&v=4",
+   "stats": {
+    "followers": 22,
+    "following": 143,
+    "repos": 11,
+    "joined": "2024-08-07"
+   },
+   "since": "2027-01-01T21:35:52.230Z"
   }
  },
  "order": [
+  "Gmfu32",
   "MiladJoodi",
   "samsonmusyoka",
   "sakim9211",
@@ -734,9 +748,9 @@
   "bxat01sec-dev"
  ],
  "hashes": {
-  "recent-followers.svg": "38483cb38063955c22a0c6912776abf49286e986",
-  "followers/README.md": "0aa33071bb9abf84875631e29f4193449758fa75",
-  "followers/names.md": "11e8bac13b5e1dcc6dfc29d52cd1b59447a4574f",
+  "recent-followers.svg": "b4d40ddc2823f08bd75bb61c476b997183895580",
+  "followers/README.md": "1947d327d90ce92ab010ae7eed3e10501e677290",
+  "followers/names.md": "bd69c7310db428d002b1a64e319545f18944e136",
   "followers/assets/btn-all.svg": "966b129a4075f99da7b9931fc681852aec34a107",
   "followers/assets/btn-pictures.svg": "087d6d7adedc3ca93cb7ea32c8bec736f4d11cc2",
   "followers/assets/btn-names.svg": "d63f295130af083346f0d423b2580f5016814096"
