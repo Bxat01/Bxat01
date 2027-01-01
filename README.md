@@ -6,7 +6,7 @@
 </a>
 
 <p align="center">
-  <img src="/github-metrics.svg?v=d687b48f" alt="Metrics" width="100%">
+  <img src="/github-metrics.svg?v=488f14e3" alt="Metrics" width="100%">
 </p>
 
 <!-- FOLLOWERS:START -->
