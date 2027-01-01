@@ -1,6 +1,6 @@
 {
  "version": 1,
- "total": 53,
+ "total": 54,
  "followers": {
   "ArturoJM0A1": {
    "login": "ArturoJM0A1",
@@ -690,9 +690,23 @@
     "joined": "2024-08-07"
    },
    "since": "2027-01-01T21:35:52.230Z"
+  },
+  "miarmely": {
+   "login": "miarmely",
+   "name": "Mert Akdemir",
+   "bio": "Software Engineer | .NET & Node.js | Backend Engineering, Databases & Distributed Systems",
+   "avatarUrl": "https://avatars.githubusercontent.com/u/120476488?s=128&u=74bcb672e165ffec901d4cd7ddf68197891fadde&v=4",
+   "stats": {
+    "followers": 536,
+    "following": 785,
+    "repos": 18,
+    "joined": "2022-12-13"
+   },
+   "since": "2027-01-01T22:52:25.263Z"
   }
  },
  "order": [
+  "miarmely",
   "Gmfu32",
   "MiladJoodi",
   "samsonmusyoka",
@@ -748,9 +762,9 @@
   "bxat01sec-dev"
  ],
  "hashes": {
-  "recent-followers.svg": "b4d40ddc2823f08bd75bb61c476b997183895580",
-  "followers/README.md": "1947d327d90ce92ab010ae7eed3e10501e677290",
-  "followers/names.md": "bd69c7310db428d002b1a64e319545f18944e136",
+  "recent-followers.svg": "4cb525729899b7fd92465dce865ca0804ae3f1a0",
+  "followers/README.md": "28c24a12809ba6752f7157d9e323d3f26b857656",
+  "followers/names.md": "b617eba76c139bcbe64a582a52aa846f0f8ae2f1",
   "followers/assets/btn-all.svg": "966b129a4075f99da7b9931fc681852aec34a107",
   "followers/assets/btn-pictures.svg": "087d6d7adedc3ca93cb7ea32c8bec736f4d11cc2",
   "followers/assets/btn-names.svg": "d63f295130af083346f0d423b2580f5016814096"
