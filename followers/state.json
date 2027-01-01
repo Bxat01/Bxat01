@@ -1,6 +1,6 @@
 {
  "version": 1,
- "total": 46,
+ "total": 47,
  "followers": {
   "ArturoJM0A1": {
    "login": "ArturoJM0A1",
@@ -599,9 +599,23 @@
     "joined": "2026-12-11"
    },
    "since": "2027-01-01T03:56:28.237Z"
+  },
+  "kmm405sa-cyber": {
+   "login": "kmm405sa-cyber",
+   "name": "Riv0Labs",
+   "bio": "Systems & Open-Source Engineer · TypeScript, Go, C#/.NET & Python · Contributor to ECharts, Ollama, chi & ILSpy",
+   "avatarUrl": "https://avatars.githubusercontent.com/u/236732594?s=128&u=b3a58b31fd0732896398a3b16101b2a10dc120c3&v=4",
+   "stats": {
+    "followers": 62,
+    "following": 292,
+    "repos": 33,
+    "joined": "2025-10-08"
+   },
+   "since": "2027-01-01T04:16:00.698Z"
   }
  },
  "order": [
+  "kmm405sa-cyber",
   "standardgalactic",
   "vitor1914",
   "Sumersingpatil2694",
@@ -650,9 +664,9 @@
   "bxat01sec-dev"
  ],
  "hashes": {
-  "recent-followers.svg": "f7878f5d5c083964b00d4ea5382c2c4c7cc8183d",
-  "followers/README.md": "0d3ef713c3d887706874417cf727147777622756",
-  "followers/names.md": "a220804efc579670b51b5eaac6f23de0b70fce4b",
+  "recent-followers.svg": "eaa643cc1d67b6a390185c0e68705de084543670",
+  "followers/README.md": "548280d8d9a36991a16eefb54173026a8cc94960",
+  "followers/names.md": "b53cd74828c978eba732fc80f8f208574c36ba99",
   "followers/assets/btn-all.svg": "c9bc79a5c0c297be6f46be1c9abc98326fa72c59",
   "followers/assets/btn-pictures.svg": "11a0ad938703a723d168a4e49fc380ec1401ab6b",
   "followers/assets/btn-names.svg": "70fa4d7a592ff09c45c5807ac2d54dedabf82c17"
