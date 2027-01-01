@@ -1,6 +1,6 @@
 {
  "version": 1,
- "total": 49,
+ "total": 50,
  "followers": {
   "ArturoJM0A1": {
    "login": "ArturoJM0A1",
@@ -638,9 +638,23 @@
     "joined": "2024-02-20"
    },
    "since": "2027-01-01T15:03:57.161Z"
+  },
+  "sakim9211": {
+   "login": "sakim9211",
+   "name": "Sakim Aktar  BASE 🟦",
+   "bio": "I'm building BASE or ARC🟦",
+   "avatarUrl": "https://avatars.githubusercontent.com/u/140902220?s=128&u=e256a2e1e9af20573f20a9445466234d16e1a6a2&v=4",
+   "stats": {
+    "followers": 42,
+    "following": 361,
+    "repos": 2,
+    "joined": "2023-07-29"
+   },
+   "since": "2027-01-01T15:54:25.026Z"
   }
  },
  "order": [
+  "sakim9211",
   "mohamedelmougy",
   "engrshuvodas",
   "kmm405sa-cyber",
@@ -692,9 +706,9 @@
   "bxat01sec-dev"
  ],
  "hashes": {
-  "recent-followers.svg": "ecda7e689ef3d287280c837a5f54e2dccca22b65",
-  "followers/README.md": "d1faacdd2ace55ad75697d4dfa43e3d499113ccd",
-  "followers/names.md": "911397e23afacb9613819308c02055ef48ef22f9",
+  "recent-followers.svg": "8e173b4cf1dc369c53bd2e0d5f72d1cbcc15b4c4",
+  "followers/README.md": "7999e6a0e4b60500dc344bb5bd52e9d3feeea19a",
+  "followers/names.md": "93f8824a37a067249bfe3f23c05b7811734233b0",
   "followers/assets/btn-all.svg": "c9bc79a5c0c297be6f46be1c9abc98326fa72c59",
   "followers/assets/btn-pictures.svg": "11a0ad938703a723d168a4e49fc380ec1401ab6b",
   "followers/assets/btn-names.svg": "70fa4d7a592ff09c45c5807ac2d54dedabf82c17"
