@@ -2,7 +2,7 @@
 
 <img src="../avatars/mwakidenis1.png" width="120" height="120" alt="mwakidenis1">
 
-**[@mwakidenis1](https://github.com/mwakidenis1)** — while \(wiggler == detected\) action = BanWigglerUser\(\);
+**[@mwakidenis1](https://github.com/mwakidenis1)** — I build 💻, You earn 💰, We grow 🌱
 
 | Followers | Following | Public repos | Joined |
 |---:|---:|---:|---|
