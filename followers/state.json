@@ -1,6 +1,6 @@
 {
  "version": 1,
- "total": 47,
+ "total": 48,
  "followers": {
   "ArturoJM0A1": {
    "login": "ArturoJM0A1",
@@ -612,9 +612,23 @@
     "joined": "2025-10-08"
    },
    "since": "2027-01-01T04:16:00.698Z"
+  },
+  "engrshuvodas": {
+   "login": "engrshuvodas",
+   "name": "Engr Shuvo Das",
+   "bio": "| 𝙵𝚒𝚟𝚎𝚛𝚛 𝙵𝚛𝚎𝚎𝚕𝚊𝚗𝚌𝚎𝚛 | 𝙳𝚒𝚐𝚒𝚝𝚊𝚕 𝙼𝚊𝚛𝚔𝚎𝚝𝚎𝚛 | 𝙿𝚛𝚘𝚐𝚛𝚊𝚖𝚖𝚎𝚛 | ",
+   "avatarUrl": "https://avatars.githubusercontent.com/u/136590233?s=128&u=23fb3c651b6274159a4c433bfdb6d26bcc9995e6&v=4",
+   "stats": {
+    "followers": 6370,
+    "following": 36984,
+    "repos": 164,
+    "joined": "2023-06-14"
+   },
+   "since": "2027-01-01T08:30:58.144Z"
   }
  },
  "order": [
+  "engrshuvodas",
   "kmm405sa-cyber",
   "standardgalactic",
   "vitor1914",
@@ -664,9 +678,9 @@
   "bxat01sec-dev"
  ],
  "hashes": {
-  "recent-followers.svg": "eaa643cc1d67b6a390185c0e68705de084543670",
-  "followers/README.md": "548280d8d9a36991a16eefb54173026a8cc94960",
-  "followers/names.md": "b53cd74828c978eba732fc80f8f208574c36ba99",
+  "recent-followers.svg": "bfd5c701c523df37f9d0f9334f14aa283ee9e1e4",
+  "followers/README.md": "506f0176b2bc2df56e0c770afdc4ffa7a871a990",
+  "followers/names.md": "14d36578326fa925d888c7bf5faf6bb097e6884c",
   "followers/assets/btn-all.svg": "c9bc79a5c0c297be6f46be1c9abc98326fa72c59",
   "followers/assets/btn-pictures.svg": "11a0ad938703a723d168a4e49fc380ec1401ab6b",
   "followers/assets/btn-names.svg": "70fa4d7a592ff09c45c5807ac2d54dedabf82c17"
