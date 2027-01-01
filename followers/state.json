@@ -1,6 +1,6 @@
 {
  "version": 1,
- "total": 50,
+ "total": 51,
  "followers": {
   "ArturoJM0A1": {
    "login": "ArturoJM0A1",
@@ -651,9 +651,23 @@
     "joined": "2023-07-29"
    },
    "since": "2027-01-01T15:54:25.026Z"
+  },
+  "samsonmusyoka": {
+   "login": "samsonmusyoka",
+   "name": "Samson Musyoka",
+   "bio": "Cloud Engineer | Automation Engineer | ICT Automation Specialist. Building reliable infrastructure and intelligent automation. Nairobi, Kenya.",
+   "avatarUrl": "https://avatars.githubusercontent.com/u/180765551?s=128&u=27547015a0a99f1581304e4396ebb6c4a035cf99&v=4",
+   "stats": {
+    "followers": 54,
+    "following": 781,
+    "repos": 49,
+    "joined": "2024-09-07"
+   },
+   "since": "2027-01-01T15:56:25.361Z"
   }
  },
  "order": [
+  "samsonmusyoka",
   "sakim9211",
   "mohamedelmougy",
   "engrshuvodas",
@@ -706,9 +720,9 @@
   "bxat01sec-dev"
  ],
  "hashes": {
-  "recent-followers.svg": "8e173b4cf1dc369c53bd2e0d5f72d1cbcc15b4c4",
-  "followers/README.md": "7999e6a0e4b60500dc344bb5bd52e9d3feeea19a",
-  "followers/names.md": "93f8824a37a067249bfe3f23c05b7811734233b0",
+  "recent-followers.svg": "26c8e603f723e7b353d90d04368b265a33b2b5b0",
+  "followers/README.md": "fa7dd479088430ee92f1806cfb97ff2e07c29dff",
+  "followers/names.md": "bb4f85e1e24d51e82d04d09daf4d5e32f1927c02",
   "followers/assets/btn-all.svg": "c9bc79a5c0c297be6f46be1c9abc98326fa72c59",
   "followers/assets/btn-pictures.svg": "11a0ad938703a723d168a4e49fc380ec1401ab6b",
   "followers/assets/btn-names.svg": "70fa4d7a592ff09c45c5807ac2d54dedabf82c17"
