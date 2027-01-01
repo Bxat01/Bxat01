@@ -1,6 +1,6 @@
 {
  "version": 1,
- "total": 45,
+ "total": 46,
  "followers": {
   "ArturoJM0A1": {
    "login": "ArturoJM0A1",
@@ -116,19 +116,6 @@
     "following": 358,
     "repos": 5,
     "joined": "2026-07-16"
-   },
-   "since": "2026-12-20T12:55:22.925Z"
-  },
-  "mohamedelmougy": {
-   "login": "mohamedelmougy",
-   "name": "Mohamed Elmougy",
-   "bio": "Full Stack Developer",
-   "avatarUrl": "https://avatars.githubusercontent.com/u/160643822?s=128&u=3f52530d701eb4cf0703bac9a87a01843da21c95&v=4",
-   "stats": {
-    "followers": 6044,
-    "following": 5906,
-    "repos": 20,
-    "joined": "2024-02-20"
    },
    "since": "2026-12-20T12:55:22.925Z"
   },
@@ -431,32 +418,6 @@
    },
    "since": "2026-12-21T14:48:41.442Z"
   },
-  "rayzien": {
-   "login": "rayzien",
-   "name": "Ray",
-   "bio": "Automation is peak>>",
-   "avatarUrl": "https://avatars.githubusercontent.com/u/328525664?s=128&u=4fc5f20734fef2de6b451a257dae2e546b42fb61&v=4",
-   "stats": {
-    "followers": 973,
-    "following": 777,
-    "repos": 40,
-    "joined": "2026-09-12"
-   },
-   "since": "2026-12-21T14:48:41.442Z"
-  },
-  "sghr-sdqi": {
-   "login": "sghr-sdqi",
-   "name": "Saghar Sadeqi",
-   "bio": "Aspiring Web Developer | Learning Programming | Building Web Projects",
-   "avatarUrl": "https://avatars.githubusercontent.com/u/345816476?s=128&u=fbe299f36dc37fb2f9373d2b79b70b1a85bd508e&v=4",
-   "stats": {
-    "followers": 836,
-    "following": 1411,
-    "repos": 4,
-    "joined": "2026-10-21"
-   },
-   "since": "2026-12-23T11:46:00.339Z"
-  },
   "s4ntrx": {
    "login": "s4ntrx",
    "name": "_s4ntrx",
@@ -586,9 +547,65 @@
     "joined": "2026-12-08"
    },
    "since": "2026-12-28T18:33:29.578Z"
+  },
+  "standardgalactic": {
+   "login": "standardgalactic",
+   "name": "Cogito Ergo Sum",
+   "bio": "𝘏𝘰𝘮𝘦 𝘰𝘧 𝘵𝘩𝘦 𝚂𝚝𝚊𝚗𝚍𝚊𝚛𝚍 𝙶𝚊𝚕𝚊𝚌𝚝𝚒𝚌 𝙰𝚕𝚙𝚑𝚊𝚋𝚎𝚝",
+   "avatarUrl": "https://avatars.githubusercontent.com/u/43516554?s=128&u=0742b59e476f52f7c2e298c5954afcc50b5b7738&v=4",
+   "stats": {
+    "followers": 35214,
+    "following": 1647045,
+    "repos": 24874,
+    "joined": "2018-09-23"
+   },
+   "since": "2027-01-01T03:56:28.237Z"
+  },
+  "vitor1914": {
+   "login": "vitor1914",
+   "name": "Israel Garajau",
+   "bio": "Data Analytics | Python • SQL • Power BI • Excel\r\nPT: Projetos práticos e aprendizado contínuo.\r\nEN: Hands-on projects and continuous learning.",
+   "avatarUrl": "https://avatars.githubusercontent.com/u/83549174?s=128&u=1a9943bb6f9adf88db847d089c7cc0753ef2cbfa&v=4",
+   "stats": {
+    "followers": 2558,
+    "following": 11463,
+    "repos": 57,
+    "joined": "2021-05-02"
+   },
+   "since": "2027-01-01T03:56:28.237Z"
+  },
+  "Sumersingpatil2694": {
+   "login": "Sumersingpatil2694",
+   "name": "Sumersing Patil",
+   "bio": "Data Analyst | Python • SQL • Machine Learning\r\nBuilt Data Analysis & ML Projects\r\nInterested in Data Analysis & AI-ML Roles\r\nOpen to Entry-Level Opportunities",
+   "avatarUrl": "https://avatars.githubusercontent.com/u/121796367?s=128&u=4ffa7eb522be3833093a1ddd4fc05e12014b36b5&v=4",
+   "stats": {
+    "followers": 3250,
+    "following": 1319,
+    "repos": 15,
+    "joined": "2023-01-02"
+   },
+   "since": "2027-01-01T03:56:28.237Z"
+  },
+  "exxf": {
+   "login": "exxf",
+   "name": "Evan Ford",
+   "bio": "Python web developer | Life long learner (RAG, ML, AI)",
+   "avatarUrl": "https://avatars.githubusercontent.com/u/368033201?s=128&u=76d15295b341f67e5cbf7c67b4f9ba4ff309e120&v=4",
+   "stats": {
+    "followers": 1595,
+    "following": 24507,
+    "repos": 4,
+    "joined": "2026-12-11"
+   },
+   "since": "2027-01-01T03:56:28.237Z"
   }
  },
  "order": [
+  "standardgalactic",
+  "vitor1914",
+  "Sumersingpatil2694",
+  "exxf",
   "bmxv",
   "seehiong",
   "buildlabs-io",
@@ -599,9 +616,7 @@
   "chiissuu",
   "IDouble",
   "s4ntrx",
-  "sghr-sdqi",
   "kiaashkan",
-  "rayzien",
   "rogerskyle0506-ui",
   "ArturoJM0A1",
   "huanchain",
@@ -612,7 +627,6 @@
   "evccnxhc-commits",
   "gamemann",
   "woodland744",
-  "mohamedelmougy",
   "salikhussain593-code",
   "JohnMwendwa",
   "mishalsabah4-maker",
@@ -636,9 +650,9 @@
   "bxat01sec-dev"
  ],
  "hashes": {
-  "recent-followers.svg": "aae0b03c356cd5c39effd1f0c9f27825b2d7946d",
-  "followers/README.md": "a05e50cacdf99feb6f62f928c13a2dfe1fb88cc9",
-  "followers/names.md": "964123c53eee83b162518828f9b80b6e15f7f3ef",
+  "recent-followers.svg": "f7878f5d5c083964b00d4ea5382c2c4c7cc8183d",
+  "followers/README.md": "0d3ef713c3d887706874417cf727147777622756",
+  "followers/names.md": "a220804efc579670b51b5eaac6f23de0b70fce4b",
   "followers/assets/btn-all.svg": "c9bc79a5c0c297be6f46be1c9abc98326fa72c59",
   "followers/assets/btn-pictures.svg": "11a0ad938703a723d168a4e49fc380ec1401ab6b",
   "followers/assets/btn-names.svg": "70fa4d7a592ff09c45c5807ac2d54dedabf82c17"
