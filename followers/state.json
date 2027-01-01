@@ -720,11 +720,11 @@
   "bxat01sec-dev"
  ],
  "hashes": {
-  "recent-followers.svg": "26c8e603f723e7b353d90d04368b265a33b2b5b0",
+  "recent-followers.svg": "b22f0a705509a0b49856087bf17a3d8fb30b5a7b",
   "followers/README.md": "fa7dd479088430ee92f1806cfb97ff2e07c29dff",
   "followers/names.md": "bb4f85e1e24d51e82d04d09daf4d5e32f1927c02",
-  "followers/assets/btn-all.svg": "c9bc79a5c0c297be6f46be1c9abc98326fa72c59",
-  "followers/assets/btn-pictures.svg": "11a0ad938703a723d168a4e49fc380ec1401ab6b",
-  "followers/assets/btn-names.svg": "70fa4d7a592ff09c45c5807ac2d54dedabf82c17"
+  "followers/assets/btn-all.svg": "966b129a4075f99da7b9931fc681852aec34a107",
+  "followers/assets/btn-pictures.svg": "087d6d7adedc3ca93cb7ea32c8bec736f4d11cc2",
+  "followers/assets/btn-names.svg": "d63f295130af083346f0d423b2580f5016814096"
  }
 }
