@@ -4,7 +4,7 @@
 
 | # | Name | Username | Profile |
 |---:|---|---|---|
-| 1 | Taha-67 | [@Taha-67](https://github.com/Taha-67) | [stats](profiles/Taha-67.md) |
+| 1 | Taha | [@Taha-67](https://github.com/Taha-67) | [stats](profiles/Taha-67.md) |
 | 2 | Mert Akdemir | [@miarmely](https://github.com/miarmely) | [stats](profiles/miarmely.md) |
 | 3 | Ammar Ibrahim | [@Gmfu32](https://github.com/Gmfu32) | [stats](profiles/Gmfu32.md) |
 | 4 | Joodi | [@MiladJoodi](https://github.com/MiladJoodi) | [stats](profiles/MiladJoodi.md) |
