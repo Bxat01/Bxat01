@@ -1,6 +1,6 @@
 {
  "version": 1,
- "total": 55,
+ "total": 56,
  "followers": {
   "ArturoJM0A1": {
    "login": "ArturoJM0A1",
@@ -716,9 +716,23 @@
     "joined": "2025-08-07"
    },
    "since": "2027-01-02T06:02:14.765Z"
+  },
+  "sabbir-noyon": {
+   "login": "sabbir-noyon",
+   "name": "Md. Sabbir Hossain",
+   "bio": "Software Engineer at Alariss Global | Shopify and E-commerce Application Developer",
+   "avatarUrl": "https://avatars.githubusercontent.com/u/100969574?s=128&u=581318dba72d26e1f20dd541b79174d5e0ae74b9&v=4",
+   "stats": {
+    "followers": 6824,
+    "following": 13454,
+    "repos": 47,
+    "joined": "2022-03-04"
+   },
+   "since": "2027-01-02T09:11:34.788Z"
   }
  },
  "order": [
+  "sabbir-noyon",
   "Taha-67",
   "miarmely",
   "Gmfu32",
@@ -776,9 +790,9 @@
   "bxat01sec-dev"
  ],
  "hashes": {
-  "recent-followers.svg": "356f302c84f972b0eb7e6f32b7548024176ef363",
-  "followers/README.md": "872f9d499a459e2cf862225ece63dbae81bcb84c",
-  "followers/names.md": "3f2c79761a94cdf1814bfe89653518b5ba1d5d69",
+  "recent-followers.svg": "bc310087d9c217c19e31be4b3faaa0ab2a4a5ede",
+  "followers/README.md": "ce8f46356b52aad719ad1df5ed083643275b35b5",
+  "followers/names.md": "6672e90280251985adebd1f135e9afdb4e663518",
   "followers/assets/btn-all.svg": "966b129a4075f99da7b9931fc681852aec34a107",
   "followers/assets/btn-pictures.svg": "087d6d7adedc3ca93cb7ea32c8bec736f4d11cc2",
   "followers/assets/btn-names.svg": "d63f295130af083346f0d423b2580f5016814096"
