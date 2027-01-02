@@ -1,6 +1,6 @@
 {
  "version": 1,
- "total": 54,
+ "total": 55,
  "followers": {
   "ArturoJM0A1": {
    "login": "ArturoJM0A1",
@@ -703,9 +703,23 @@
     "joined": "2022-12-13"
    },
    "since": "2027-01-01T22:52:25.263Z"
+  },
+  "Taha-67": {
+   "login": "Taha-67",
+   "name": "Mohammed Taha",
+   "bio": "Software Developer & Creative Technologist.",
+   "avatarUrl": "https://avatars.githubusercontent.com/u/225175886?s=128&u=83a5aa71064ae7eaa30f26e43ffa18a98c3dd466&v=4",
+   "stats": {
+    "followers": 11,
+    "following": 596,
+    "repos": 4,
+    "joined": "2025-08-07"
+   },
+   "since": "2027-01-02T06:02:14.765Z"
   }
  },
  "order": [
+  "Taha-67",
   "miarmely",
   "Gmfu32",
   "MiladJoodi",
@@ -762,9 +776,9 @@
   "bxat01sec-dev"
  ],
  "hashes": {
-  "recent-followers.svg": "4cb525729899b7fd92465dce865ca0804ae3f1a0",
-  "followers/README.md": "28c24a12809ba6752f7157d9e323d3f26b857656",
-  "followers/names.md": "b617eba76c139bcbe64a582a52aa846f0f8ae2f1",
+  "recent-followers.svg": "45fd4440667c475906fd646b96da3f7cd84d52d3",
+  "followers/README.md": "872f9d499a459e2cf862225ece63dbae81bcb84c",
+  "followers/names.md": "5ac1341dca9e5845fef08b56396dc3a9b302aa7a",
   "followers/assets/btn-all.svg": "966b129a4075f99da7b9931fc681852aec34a107",
   "followers/assets/btn-pictures.svg": "087d6d7adedc3ca93cb7ea32c8bec736f4d11cc2",
   "followers/assets/btn-names.svg": "d63f295130af083346f0d423b2580f5016814096"
