@@ -1,6 +1,6 @@
 {
  "version": 1,
- "total": 56,
+ "total": 57,
  "followers": {
   "ArturoJM0A1": {
    "login": "ArturoJM0A1",
@@ -729,9 +729,23 @@
     "joined": "2022-03-04"
    },
    "since": "2027-01-02T09:11:34.788Z"
+  },
+  "Nai64": {
+   "login": "Nai64",
+   "name": "nai",
+   "bio": "Developer",
+   "avatarUrl": "https://avatars.githubusercontent.com/u/122532548?s=128&v=4",
+   "stats": {
+    "followers": 8707,
+    "following": 167929,
+    "repos": 10,
+    "joined": "2023-01-12"
+   },
+   "since": "2027-01-02T11:11:30.827Z"
   }
  },
  "order": [
+  "Nai64",
   "sabbir-noyon",
   "Taha-67",
   "miarmely",
@@ -790,9 +804,9 @@
   "bxat01sec-dev"
  ],
  "hashes": {
-  "recent-followers.svg": "bc310087d9c217c19e31be4b3faaa0ab2a4a5ede",
-  "followers/README.md": "ce8f46356b52aad719ad1df5ed083643275b35b5",
-  "followers/names.md": "6672e90280251985adebd1f135e9afdb4e663518",
+  "recent-followers.svg": "71f2fba9fd41a864e358bcf6c14049daf6cedb78",
+  "followers/README.md": "a4560fbf237fdbdf8a44bcd2305542648cc3eec9",
+  "followers/names.md": "03434d4082fac49d80be282a2d5506600f321335",
   "followers/assets/btn-all.svg": "966b129a4075f99da7b9931fc681852aec34a107",
   "followers/assets/btn-pictures.svg": "087d6d7adedc3ca93cb7ea32c8bec736f4d11cc2",
   "followers/assets/btn-names.svg": "d63f295130af083346f0d423b2580f5016814096"
