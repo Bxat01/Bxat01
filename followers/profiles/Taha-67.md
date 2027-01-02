@@ -1,4 +1,4 @@
-# Mohammed Taha
+# Taha-67
 
 <img src="../avatars/Taha-67.png" width="120" height="120" alt="Taha-67">
 
@@ -6,6 +6,6 @@
 
 | Followers | Following | Public repos | Joined |
 |---:|---:|---:|---|
-| 11 | 596 | 4 | 2025-08-07 |
+| 16 | 747 | 4 | 2025-08-07 |
 
 _Tracked since 2027-01-02_ · [← All followers](../README.md)
