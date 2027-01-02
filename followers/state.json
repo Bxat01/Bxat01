@@ -1,6 +1,6 @@
 {
  "version": 1,
- "total": 57,
+ "total": 58,
  "followers": {
   "ArturoJM0A1": {
    "login": "ArturoJM0A1",
@@ -742,9 +742,23 @@
     "joined": "2023-01-12"
    },
    "since": "2027-01-02T11:11:30.827Z"
+  },
+  "Indika94": {
+   "login": "Indika94",
+   "name": "Ninja63",
+   "bio": "",
+   "avatarUrl": "https://avatars.githubusercontent.com/u/165026642?s=128&u=ebc7d3f67e5e023f5d4c68fdd2a01f008876a2d0&v=4",
+   "stats": {
+    "followers": 30,
+    "following": 428,
+    "repos": 5,
+    "joined": "2024-03-26"
+   },
+   "since": "2027-01-02T16:04:13.523Z"
   }
  },
  "order": [
+  "Indika94",
   "Nai64",
   "sabbir-noyon",
   "Taha-67",
@@ -804,9 +818,9 @@
   "bxat01sec-dev"
  ],
  "hashes": {
-  "recent-followers.svg": "71f2fba9fd41a864e358bcf6c14049daf6cedb78",
-  "followers/README.md": "a4560fbf237fdbdf8a44bcd2305542648cc3eec9",
-  "followers/names.md": "03434d4082fac49d80be282a2d5506600f321335",
+  "recent-followers.svg": "c01161c761e94a72d58e65c5daa271b08554bdfc",
+  "followers/README.md": "1724b297d3869e27ea368dc80da434d59bc0b2c6",
+  "followers/names.md": "7f2f60a9fbc55a9cf18dbf9b4fa484dbed6b45ec",
   "followers/assets/btn-all.svg": "966b129a4075f99da7b9931fc681852aec34a107",
   "followers/assets/btn-pictures.svg": "087d6d7adedc3ca93cb7ea32c8bec736f4d11cc2",
   "followers/assets/btn-names.svg": "d63f295130af083346f0d423b2580f5016814096"
